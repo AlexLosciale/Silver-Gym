@@ -1,0 +1,13 @@
+<h2>Orari e corsi della palestra</h2>
+<table>
+  <tr>
+    <th>Corso</th>
+    <th>Orario</th>
+    <th>Istruttore</th>
+  </tr>
+  <tr *ngFor="let corso of classes()">
+    <td>{{ corso.nome }}</td>
+    <td>{{ corso.orario }}</td>
+    <td>{{ corso.istruttore }}</td>
+  </tr>
+</table>

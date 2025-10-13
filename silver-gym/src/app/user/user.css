@@ -1,0 +1,13 @@
+h2 {
+  text-align: center;
+  color: #34495e;
+}
+ul {
+  list-style: none;
+  padding: 0;
+  max-width: 400px;
+  margin: 0 auto;
+}
+li {
+  margin-bottom: 10px;
+}

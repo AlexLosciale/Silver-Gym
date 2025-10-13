@@ -1,0 +1,9 @@
+<h2>Scheda di {{ userName() }}</h2>
+<ul>
+<li *ngFor="let giorno of workouts()">
+    <strong>{{ giorno.giorno }}:</strong>
+    <ul>
+        <li *ngFor="let ex of giorno.esercizi">{{ ex }}</li>
+    </ul>
+</li>
+</ul>
