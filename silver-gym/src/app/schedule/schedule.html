@@ -1,13 +1,32 @@
-<h2>Orari e corsi della palestra</h2>
-<table>
-  <tr>
-    <th>Corso</th>
-    <th>Orario</th>
-    <th>Istruttore</th>
-  </tr>
-  <tr *ngFor="let corso of classes()">
-    <td>{{ corso.nome }}</td>
-    <td>{{ corso.orario }}</td>
-    <td>{{ corso.istruttore }}</td>
-  </tr>
-</table>
+<div class="container my-5">
+  <h2 class="text-center mb-4">Orari Corsi</h2>
+
+  <div class="row g-4">
+    <div class="col-md-4" *ngFor="let corso of classes()">
+      <div class="card h-100 shadow-sm">
+        
+
+        <img [src]="corso.image" alt="{{ corso.nome }}" class="card-img-top" style="height: 200px; object-fit: cover;">
+        
+
+        <div class="card-body d-flex flex-column justify-content-between">
+          <div>
+            <h5 class="card-title">{{ corso.nome }}</h5>
+            <p class="card-text"><strong>Istruttore:</strong> {{ corso.istruttore }}</p>
+            <p class="card-text"><strong>Costo:</strong> {{ corso.costo }}</p>
+
+            <ul class="list-group list-group-flush">
+              <li class="list-group-item" *ngFor="let s of corso.sessioni">
+                <strong>{{ s.giorno }}:</strong> {{ s.orario }}
+              </li>
+            </ul>
+          </div>
+
+          <div class="mt-3 text-center">
+            <button class="btn w-100" style="background-color: #3e444b; color: white;">Iscriviti</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
